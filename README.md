@@ -1,9 +1,11 @@
-<h1 align="center">Olá, eu sou o João 👋</h1>
-
-<h3 align="center">Desenvolvedor Front-end em formação</h3>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0d1117,100:1f6feb&text=João%20Pedro&fontColor=ffffff&fontSize=42&fontAlignY=35&desc=Front-end%20Developer%20em%20formação&descAlignY=55&descSize=18" />
 
 <p align="center">
-  Construindo, aprendendo e evoluindo um projeto de cada vez.
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Construindo+projetos+reais+enquanto+aprendo;HTML+%7C+CSS+%7C+JavaScript;IA+aplicada+ao+desenvolvimento;Sempre+aprendendo+e+evoluindo" />
+</p>
+
+<p align="center">
+  💻 Desenvolvimento Web &nbsp;•&nbsp; 🚀 Projetos próprios &nbsp;•&nbsp; 🤖 IA aplicada ao desenvolvimento
 </p>
 
 ---
@@ -20,7 +22,7 @@
 
 ## 🚀 Tecnologias e ferramentas
 
-<p>
+<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
 </p>
 
@@ -77,3 +79,5 @@ const joao = {
 <p align="center">
   <strong>Obrigado por visitar meu perfil! 🚀</strong>
 </p>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0d1117,100:1f6feb" />
