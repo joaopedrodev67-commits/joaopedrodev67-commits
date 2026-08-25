@@ -42,22 +42,13 @@ Site institucional desenvolvido para apresentar a história, atividades e inform
 
 ---
 
-## 📚 Atualmente estudando
+## 🎯 Foco atual
 
-- JavaScript
-- HTML e CSS
-- Git e GitHub
-- Desenvolvimento de aplicações web
-- Inteligência Artificial aplicada ao desenvolvimento
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=joaopedrodev67-commits&show_icons=true&hide_border=true&theme=github_dark" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=joaopedrodev67-commits&layout=compact&hide_border=true&theme=github_dark" />
-</p>
+- ⚡ Aprofundando meus conhecimentos em **JavaScript**
+- 🎨 Evoluindo em **HTML e CSS** para criar interfaces melhores
+- 🔧 Praticando **Git e GitHub** no desenvolvimento dos meus projetos
+- 🌐 Criando aplicações web e projetos próprios
+- 🤖 Aprimorando o uso de **Inteligência Artificial aplicada ao desenvolvimento**
 
 ---
 
